@@ -1,4 +1,4 @@
-[![Yerdaulet Damir — AI product engineer and full-stack engineer](https://coolreadme.xyz/api/cinematic?user=yerdaulet-damir&status=AI%20PRODUCT%20ENGINEER&focus=AI%20agents%20%C2%B7%20full-stack%20%C2%B7%20product%20systems&accent=%23A78BFA&v=20260907b)](https://yerdaulet.xyz)
+<a href="https://yerdaulet.xyz"><img alt="Yerdaulet Damir, product and growth engineer: AI products, growth and go-to-market" width="100%" src="./assets/hero-steppe.jpg"></a>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yerdaulet-damir"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
@@ -37,6 +37,11 @@ I'm Yerdaulet Damir, a product engineer and AI engineer based in Abu Dhabi, UAE.
 - **[JSON Vision](https://open-vsx.org/extension/aimyerdaulet/json-vision)** — a VS Code extension that indexes JSONL byte offsets, reads only visible rows and virtualizes tables, posts, trees and schema graphs. An 84 MB, 72,143-line file indexes in about 80 ms; 1,944 Open VSX downloads. [Source](https://github.com/yerdaulet-damir/json-vision).
 - **[OpenQuiz](https://github.com/yerdaulet-damir/openquiz)** and **[Lawnode](https://github.com/yerdaulet-damir/lawnode)** cover two different product domains: an open-source Quizlet/Anki alternative and regulatory contradiction detection with graph analytics and multilingual NLI.
 
+## Videos
+
+<a href="https://www.youtube.com/@yerdauletdamir"><img alt="Yerdaulet Damir on YouTube: building products with AI, on camera" width="100%" src="./assets/what-i-publish.jpg"></a>
+
+On [YouTube](https://www.youtube.com/@yerdauletdamir) I film what building products with AI looks like day to day: shipping, growth experiments, the research I study at MBZUAI, and the training and travel around it.
 
 ## GitHub stats
 
