@@ -7,7 +7,7 @@
   <a href="https://yerdaulet.xyz"><img alt="Website" src="https://img.shields.io/badge/yerdaulet.xyz-111827?style=flat-square&logo=safari&logoColor=white"></a>
 </p>
 
-I'm Yerdaulet Damir, a product engineer and AI engineer based in Abu Dhabi, UAE. I have worked as a CTO / Technical Lead, full-stack engineer and AI product engineer, owning frontend, backend, AI agents, payments, cloud infrastructure, CI/CD and on-premise systems. I have built multi-provider AI platforms, multi-tenant sales agents, EdTech products, farm-operations software, GovTech regulatory-analysis tools and software connected to physical access hardware. I also teach AI-native development, host technical sessions and speak at technology events. Outside software, I have performed in theatre and recorded event invitations and character voices as a professional voice-over artist. I study AI Engineering at MBZUAI.
+I'm Yerdaulet Damir, a product engineer and AI engineer based in Abu Dhabi, UAE. I have worked as a CTO / Technical Lead, full-stack engineer and AI product engineer, owning frontend, backend, AI agents, payments, cloud infrastructure, CI/CD and on-premise systems. I have built multi-provider AI platforms, multi-tenant sales agents, EdTech products, farm-operations software, GovTech regulatory-analysis tools and software connected to physical access hardware. I also teach AI-native development, host technical sessions and speak at technology events. Outside software, I have performed in theatre and recorded event invitations and character voices as a professional voice-over artist. AI Engineering at MBZUAI.
 
 [![Andrej Karpathy: The hottest new programming language is English](https://coolreadme.xyz/api/x-card?user=Andrej%20Karpathy&handle=karpathy&img=https%3A%2F%2Favatars.githubusercontent.com%2Fkarpathy&verified=true&style=compact&theme=dark&content=The%20hottest%20new%20programming%20language%20is%20English&replies=1.8K&retweets=7.8K&likes=60.8K&bookmarks=%E2%80%94&views=10.8M&time=Jan%2024%2C%202023&link=https%3A%2F%2Fx.com%2Fkarpathy%2Fstatus%2F1617979122625712128&v=20260907a)](https://x.com/karpathy/status/1617979122625712128)
 
@@ -41,7 +41,7 @@ I'm Yerdaulet Damir, a product engineer and AI engineer based in Abu Dhabi, UAE.
 
 <a href="https://www.youtube.com/@yerdauletdamir"><img alt="Yerdaulet Damir on YouTube: building products with AI, on camera" width="100%" src="./assets/what-i-publish.jpg"></a>
 
-On [YouTube](https://www.youtube.com/@yerdauletdamir) I film what building products with AI looks like day to day: shipping, growth experiments, the research I study at MBZUAI, and the training and travel around it.
+On [YouTube](https://www.youtube.com/@yerdauletdamir) I film what building products with AI looks like day to day: shipping, growth experiments, AI research at MBZUAI, and the training and travel around it.
 
 ## GitHub stats
 
